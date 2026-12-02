@@ -88,7 +88,7 @@ jobs:
           mkdir -p "$RUNNER_TEMP/helm-bin"
           install "$RUNNER_TEMP/linux-amd64/helm" "$RUNNER_TEMP/helm-bin/helm"
           echo "$RUNNER_TEMP/helm-bin" >> "$GITHUB_PATH"
-      - uses: sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532 # v4.1.3
+      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
       - name: Publish immutable chart version and sign its digest
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
