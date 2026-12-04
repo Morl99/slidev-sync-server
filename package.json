@@ -36,7 +36,7 @@
   },
   "dependencies": {
     "fastify": "^5.12.8",
-    "ws": "^8.23.0"
+    "ws": "^8.23.1"
   },
   "devDependencies": {
     "@types/node": "^24.19.2",
